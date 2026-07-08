@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>PokerDealsHub — PPPoker, ClubGG, X-Poker'da %70 Rakeback + $500 Bonus</title>
+<meta name="description" content="Özel poker ağı: %70'e varan rakeback + $500 hoş geldin paketi. Yumuşak masalar, hızlı ödemeler. Telegram üzerinden erişim.">
+<meta name="theme-color" content="#0E1A2E">
+<meta property="og:title" content="PokerDealsHub — %70 rakeback + $500 bonus">
+<meta property="og:description" content="PPPoker, ClubGG ve X-Poker'da özel deal'ler. Gerçek ödemeler, canlı masalar.">
+<meta property="og:type" content="website">
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2245051659679430');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2245051659679430&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,400;9..144,0,500;9..144,0,600;9..144,0,700;9..144,1,400;9..144,1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ============ TOKENS ============ */
+  :root {
+    --bg: #0E1A2E;
+    --bg-2: #16253E;
+    --bg-3: #1E304C;
+    --ink: #F4EDDD;
+    --ink-dim: #A69C88;
+    --ink-mute: #6D6659;
+    --line: #223349;
+    --line-warm: #2C3F5C;
+    --vermillion: #E5442C;
+    --vermillion-hot: #FF5638;
+    --brass: #C9A76B;
+    --brass-hot: #E1BC7A;
+    --mint: #7FB88E;
+
+    --serif: "Fraunces", "Times New Roman", Georgia, serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono: "JetBrains Mono", "SF Mono", Menlo, monospace;
+
+    --page: clamp(16px, 4vw, 40px);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+
+  ::selection { background: var(--vermillion); color: var(--ink); }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 100;
+    opacity: 0.035;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+
+  .amb-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+  }
+  .amb-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(201, 167, 107, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201, 167, 107, 0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse at 70% 40%, black 5%, transparent 60%);
+    -webkit-mask-image: radial-gradient(ellipse at 70% 40%, black 5%, transparent 60%);
+  }
+  .amb-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 800px 600px at 75% 30%, rgba(229, 68, 44, 0.08), transparent 60%),
+                radial-gradient(ellipse 900px 700px at 15% 80%, rgba(201, 167, 107, 0.05), transparent 60%);
+  }
+
+  .container {
+    max-width: 1340px;
+    margin: 0 auto;
+    padding: 0 var(--page);
+    position: relative;
+    width: 100%;
+    z-index: 1;
+  }
+
+  /* ============ NAV ============ */
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    background: rgba(14, 26, 46, 0.75);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 0;
+    gap: 20px;
+  }
+  .logo {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(20px, 2vw, 24px);
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    line-height: 1;
+  }
+  .logo em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--vermillion);
+    font-variation-settings: "opsz" 144;
+  }
+
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 20px;
+    background: var(--vermillion);
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 2px;
+    transition: background .15s, transform .15s;
+  }
+  .nav-cta:hover { background: var(--vermillion-hot); transform: translateY(-1px); }
+  .nav-cta svg { width: 16px; height: 16px; }
+
+  /* ============ HERO ============ */
+  .hero {
+    padding: clamp(48px, 7vw, 88px) 0 clamp(60px, 8vw, 100px);
+    position: relative;
+    overflow: hidden;
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 60px;
+    align-items: center;
+    width: 100%;
+  }
+  @media (min-width: 900px) {
+    .hero-grid { grid-template-columns: 1.05fr 1fr; gap: 80px; }
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin-bottom: 32px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 36px;
+    height: 1px;
+    background: var(--brass);
+  }
+  .eyebrow-dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--mint);
+    box-shadow: 0 0 10px var(--mint);
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse { 50% { opacity: 0.35; } }
+
+  .hero h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(40px, 6.7vw, 88px);
+    line-height: 0.96;
+    letter-spacing: -0.03em;
+    margin-bottom: 28px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--vermillion);
+    font-variation-settings: "opsz" 144;
+  }
+
+  .hero-sub {
+    font-size: clamp(16px, 1.35vw, 18px);
+    line-height: 1.6;
+    color: var(--ink-dim);
+    max-width: 560px;
+    margin-bottom: 40px;
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 48px;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 19px 32px;
+    background: var(--vermillion);
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 2px;
+    transition: all .2s;
+    position: relative;
+    overflow: hidden;
+  }
+  .btn-primary::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--vermillion-hot);
+    transform: translateX(-100%);
+    transition: transform .3s ease;
+  }
+  .btn-primary:hover::before { transform: translateX(0); }
+  .btn-primary > * { position: relative; z-index: 1; }
+  .btn-primary svg { width: 18px; height: 18px; }
+  .btn-primary .arrow { transition: transform .2s; }
+  .btn-primary:hover .arrow { transform: translateX(3px); }
+
+  .proof-strip {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 32px;
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+  }
+  @media (min-width: 640px) { .proof-strip { grid-template-columns: repeat(4, 1fr); } }
+
+  .proof-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .proof-value {
+    font-family: var(--serif);
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    line-height: 1;
+  }
+  .proof-value .unit { color: var(--brass); }
+  .proof-label {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  /* ============ HERO VISUAL — SPECIMEN PLATE ============ */
+  .hero-visual {
+    position: relative;
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .plate-side {
+    position: absolute;
+    left: -8px;
+    top: 40px;
+    bottom: 40px;
+    width: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 3;
+    pointer-events: none;
+  }
+  .plate-side .tick {
+    width: 8px;
+    height: 1px;
+    background: var(--brass);
+    opacity: 0.4;
+  }
+  .plate-side .label {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.24em;
+    color: var(--brass);
+    text-transform: uppercase;
+    opacity: 0.7;
+  }
+  @media (max-width: 720px) { .plate-side { display: none; } }
+
+  .plate {
+    position: relative;
+    background: var(--bg-2);
+    border: 1px solid var(--line-warm);
+    padding: clamp(28px, 4vw, 40px) clamp(24px, 3.5vw, 36px) clamp(22px, 3vw, 30px);
+    overflow: hidden;
+    border-radius: 1px;
+  }
+  .plate::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(201, 167, 107, 0.04) 1px, transparent 1px);
+    background-size: 100% 8px;
+    pointer-events: none;
+  }
+  .plate::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 80% 0%, rgba(229, 68, 44, 0.06), transparent 55%);
+    pointer-events: none;
+  }
+  .plate > * { position: relative; z-index: 1; }
+
+  .plate-hd {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: clamp(20px, 3vw, 28px);
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .plate-hd .hd-brand {
+    color: var(--brass);
+    font-weight: 600;
+    letter-spacing: 0.2em;
+  }
+  .plate-hd .hd-id { color: var(--ink-dim); }
+
+  .plate-ratio {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: clamp(20px, 3vw, 28px);
+    position: relative;
+  }
+  .ratio-old {
+    font-family: var(--serif);
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 400;
+    line-height: 1;
+    color: var(--ink-mute);
+    letter-spacing: -0.02em;
+    position: relative;
+    display: inline-block;
+    margin-bottom: -8px;
+    padding-right: 6px;
+  }
+  .ratio-old::after {
+    content: "";
+    position: absolute;
+    left: -6%;
+    right: -6%;
+    top: 52%;
+    height: 2px;
+    background: var(--vermillion);
+    transform: rotate(-8deg);
+  }
+  .ratio-old .lbl {
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-right: 8px;
+    vertical-align: 10px;
+  }
+
+  .ratio-new {
+    font-family: var(--serif);
+    font-size: clamp(120px, 20vw, 200px);
+    font-weight: 500;
+    line-height: 0.82;
+    color: var(--ink);
+    letter-spacing: -0.055em;
+    font-variation-settings: "opsz" 144;
+    position: relative;
+    display: inline-block;
+  }
+  .ratio-new .pct {
+    color: var(--vermillion);
+    font-size: 0.4em;
+    vertical-align: super;
+    line-height: 0.5;
+    margin-left: 6px;
+    font-weight: 600;
+  }
+  .ratio-new .lbl {
+    display: block;
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin-top: 8px;
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  .plate-math {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: clamp(14px, 2.2vw, 20px) 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .math-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-family: var(--mono);
+    font-variant-numeric: tabular-nums;
+  }
+  .math-row .k {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .math-row .v {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--ink-dim);
+    font-weight: 500;
+  }
+  .math-row.strike .v {
+    color: var(--ink-mute);
+    text-decoration: line-through;
+    text-decoration-color: rgba(229, 68, 44, 0.7);
+    text-decoration-thickness: 1.5px;
+  }
+
+  .plate-payoff {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 20px;
+    padding-top: clamp(18px, 2.5vw, 24px);
+  }
+  .payoff-num {
+    font-family: var(--serif);
+    font-size: clamp(48px, 8vw, 76px);
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: -0.035em;
+    line-height: 0.9;
+    font-variation-settings: "opsz" 144;
+  }
+  .payoff-num .plus {
+    color: var(--vermillion);
+    font-style: italic;
+    font-weight: 400;
+  }
+  .payoff-cap {
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin-top: 8px;
+    line-height: 1.5;
+  }
+  .payoff-cap .strong { color: var(--ink); }
+
+  .stamp-wrap {
+    padding-bottom: 6px;
+  }
+  .stamp {
+    display: inline-block;
+    transform: rotate(-6deg);
+    padding: 6px 12px 5px;
+    border: 2px solid var(--vermillion);
+    color: var(--vermillion);
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    opacity: 0.85;
+    position: relative;
+    line-height: 1;
+  }
+  .stamp::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.4'/></filter><rect width='100%25' height='100%25' fill='%2316253E' filter='url(%23n)' opacity='0.5'/></svg>");
+    mix-blend-mode: screen;
+    opacity: 0.4;
+    pointer-events: none;
+  }
+
+  .plate-ft {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: clamp(18px, 2.5vw, 24px);
+    padding-top: 14px;
+    border-top: 1px dashed var(--line-warm);
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .plate-ft .suits {
+    color: var(--brass);
+    letter-spacing: 0.3em;
+    font-family: var(--serif);
+    font-size: 11px;
+  }
+
+  /* ============ FOOTER ============ */
+  footer {
+    background: var(--bg-2);
+    border-top: 1px solid var(--line);
+    padding: 24px 0;
+    position: relative;
+    z-index: 2;
+  }
+  .foot-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--ink-mute);
+  }
+  .foot-inner .safety {
+    color: var(--vermillion);
+    letter-spacing: 0.14em;
+  }
+
+  /* ============ MOBILE STICKY CTA ============ */
+  .mobile-cta {
+    position: fixed;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    z-index: 60;
+    display: none;
+  }
+  @media (max-width: 720px) { .mobile-cta { display: block; } }
+  .mobile-cta a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px;
+    background: var(--vermillion);
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5), 0 0 0 1px rgba(244, 237, 221, 0.06);
+  }
+  .mobile-cta a svg { width: 18px; height: 18px; }
+
+  @media (max-width: 720px) {
+    footer { padding-bottom: 90px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="/" class="logo">Poker<em>Deals</em>Hub</a>
+    <a href="https://t.me/pdh_support_bot" class="nav-cta tg-link" data-cta-location="nav" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+      Telegram
+    </a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="amb-bg"></div>
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Oyuncular için en iyi poker deal'leri · 2026
+      </div>
+      <h1>
+        <em>%70</em>'e varan rakeback.<br>
+        Artı <em>$500</em> bankroll bonusu.
+      </h1>
+      <p class="hero-sub">
+        PokerDealsHub — PPPoker, ClubGG, X-Poker ve PokerBros'ta çalışan özel poker deal ağıdır. Amatörlerle dolu yumuşak masalar, dürüst ödeme süreci, 24 saatte çekim. Her şey Telegram'da hallolur — form yok, kayıt yok, «başvurunuzu bırakın» diye bir şey de yok.
+      </p>
+      <div class="cta-row">
+        <a href="https://t.me/pdh_support_bot" class="btn-primary tg-link" data-cta-location="hero" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+          Telegram'dan Deal'ini Al
+          <span class="arrow">→</span>
+        </a>
+      </div>
+      <div class="proof-strip">
+        <div class="proof-item">
+          <div class="proof-value">4 200<span class="unit">+</span></div>
+          <div class="proof-label">Aktif oyuncu</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-value">$500</div>
+          <div class="proof-label">Hoş geldin paketi</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-value"><span class="unit">%</span>70</div>
+          <div class="proof-label">Rakeback'e kadar</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-value">24<span class="unit">s</span></div>
+          <div class="proof-label">İlk ödeme</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="plate-side" aria-hidden="true">
+        <span class="tick"></span>
+        <span class="label">Edition · Q4 · 08842</span>
+        <span class="tick"></span>
+      </div>
+
+      <div class="plate">
+        <div class="plate-hd">
+          <span class="hd-brand">PDH · Specimen</span>
+          <span class="hd-id">Nº 08842 / Q4-26</span>
+        </div>
+
+        <div class="plate-ratio">
+          <span class="ratio-old"><span class="lbl">Standard</span>15%</span>
+          <span class="ratio-new">70<span class="pct">%</span>
+            <span class="lbl">PDH rakeback rate<br>on Union network</span>
+          </span>
+        </div>
+
+        <div class="plate-math">
+          <div class="math-row">
+            <span class="k">Rake generated</span>
+            <span class="v">$2,140.00</span>
+          </div>
+          <div class="math-row strike">
+            <span class="k">Standard payout · 15%</span>
+            <span class="v">$321.00</span>
+          </div>
+          <div class="math-row">
+            <span class="k">PDH payout · 70%</span>
+            <span class="v" style="color: var(--ink); font-weight: 600;">$1,498.00</span>
+          </div>
+        </div>
+
+        <div class="plate-payoff">
+          <div>
+            <div class="payoff-num"><span class="plus">+</span>$1,177</div>
+            <div class="payoff-cap">Player gain per settlement<br><span class="strong">Paid 21h 43m · TRC-20</span></div>
+          </div>
+          <div class="stamp-wrap">
+            <span class="stamp">Settled</span>
+          </div>
+        </div>
+
+        <div class="plate-ft">
+          <span>Union Ledger · PDH</span>
+          <span class="suits">♠ ♥ ♦ ♣</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container foot-inner">
+    <div>© 2026 PokerDealsHub</div>
+    <div class="safety">18+ · Sorumlu oynayın</div>
+  </div>
+</footer>
+
+<!-- ============ MOBILE STICKY CTA ============ -->
+<div class="mobile-cta">
+  <a href="https://t.me/pdh_support_bot" class="tg-link" data-cta-location="mobile_sticky" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+    Telegram'dan Deal'ini Al
+  </a>
+</div>
+
+<!-- ============ META PIXEL: LEAD TRACKING ON CTA CLICKS ============ -->
+<script>
+(function() {
+  // Уникальный ID события — для дедупликации, если позже подключишь Conversion API на сервере
+  function generateEventID() {
+    return 'lead_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+  }
+
+  // Определяем, откуда именно кликнули (data-cta-location)
+  function getLocation(el) {
+    return el.getAttribute('data-cta-location') || 'unknown';
+  }
+
+  // Отправка Lead-события в Facebook Pixel
+  function fireLead(el) {
+    if (typeof fbq === 'undefined') {
+      // Пиксель не успел загрузиться — тихо выходим
+      return;
+    }
+    var location = getLocation(el);
+    var eventID = generateEventID();
+
+    fbq('track', 'Lead', {
+      content_name: 'telegram_cta_' + location, // telegram_cta_nav / _hero / _mobile_sticky
+      content_category: location,
+      currency: 'USD',
+      value: 500.00 // ценность лида для оптимизации кампаний
+    }, { eventID: eventID });
+
+    // Раскомментируй для отладки в консоли:
+    // console.log('[FB Pixel] Lead fired', { location: location, eventID: eventID });
+  }
+
+  // Вешаем обработчик на все ссылки с классом tg-link
+  document.querySelectorAll('a.tg-link').forEach(function(a) {
+    // pointerdown ловит клик РАНЬШЕ чем click — надёжнее для случаев,
+    // когда браузер может успеть увести пользователя со страницы
+    a.addEventListener('pointerdown', function() { fireLead(a); }, { passive: true });
+
+    // click как fallback — на случай, если pointerdown не сработал (клавиатура, ассистивные технологии)
+    a.addEventListener('click', function() { fireLead(a); });
+  });
+})();
+</script>
+
+</body>
+</html>
